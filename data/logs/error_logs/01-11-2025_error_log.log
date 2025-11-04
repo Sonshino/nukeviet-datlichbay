@@ -1,0 +1,23 @@
+[Sat, 01 Nov 2025 14:08:49 +0700] [localhost] [::1] [Warning(2): file_get_contents(D:/laragon/www/nukeviet/themes/default/modules/news\viewcat_main_right.tpl): Failed to open stream: No such file or directory] [FILE: /includes/xtemplate.class.php] [LINE: 1333] [TRACE:]
+#1  LINE: 369   FILE: /index.php
+#2  LINE: 189   FILE: /modules/news/funcs/main.php
+#3  LINE: 423   FILE: /modules/news/theme.php
+#4  LINE: 395   FILE: /includes/xtemplate.class.php
+#5  LINE: 506   FILE: /includes/xtemplate.class.php
+#6  LINE: 537   FILE: /includes/xtemplate.class.php
+#7  LINE: 1365  FILE: /includes/xtemplate.class.php
+#8  LINE: 1333  FILE: /includes/xtemplate.class.php
+
+[Sat, 01 Nov 2025 14:20:26 +0700] [localhost] [::1] [Error(1): Uncaught Error: Call to undefined function nv_site_theme() in D:\laragon\www\nukeviet\modules\news\funcs\main.php:362
+Stack trace:
+#0 D:\laragon\www\nukeviet\index.php(369): require()
+#1 {main}
+  thrown] [FILE: /modules/news/funcs/main.php] [LINE: 362]
+[Sat, 01 Nov 2025 18:56:52 +0700] [localhost] [::1] [Error(1): Uncaught Error: Call to undefined function nv_is_user() in D:\laragon\www\nukeviet\modules\bacsi\funcs\main.php:24
+Stack trace:
+#0 D:\laragon\www\nukeviet\index.php(369): require()
+#1 {main}
+  thrown] [FILE: /modules/bacsi/funcs/main.php] [LINE: 24]
+[Sat, 01 Nov 2025 18:58:38 +0700] [localhost] [::1] [Warning(2): Undefined array key "list_addlichkham"] [FILE: /modules/bacsi/funcs/datlichkhambacsi.php] [LINE: 9] [TRACE:]
+#1  LINE: 369   FILE: /index.php
+

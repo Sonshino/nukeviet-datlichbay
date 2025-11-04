@@ -1,0 +1,14 @@
+[Thu, 09 Oct 2025 16:41:04 +0700] [localhost] [::1] [Error(1): Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'date' at row 1 in D:\laragon\www\nukeviet\vendor\vinades\nukeviet\Core\Database.php:694
+Stack trace:
+#0 D:\laragon\www\nukeviet\vendor\vinades\nukeviet\Core\Database.php(694): PDOStatement->execute(NULL)
+#1 D:\laragon\www\nukeviet\modules\datlichkham\admin\add.php(44): NukeViet\Core\NukeVietPDOStatement->execute()
+#2 D:\laragon\www\nukeviet\admin\index.php(182): require('D:\\laragon\\www\\...')
+#3 {main}
+  thrown] [FILE: /vendor/vinades/nukeviet/Core/Database.php] [LINE: 694]
+[Thu, 09 Oct 2025 16:52:09 +0700] [localhost] [::1] [Error(1): Uncaught TypeError: date(): Argument #2 ($timestamp) must be of type ?int, string given in D:\laragon\www\nukeviet\includes\functions.php:898
+Stack trace:
+#0 D:\laragon\www\nukeviet\includes\functions.php(898): date('d/m/Y', '2025-10-06')
+#1 D:\laragon\www\nukeviet\modules\datlichkham\admin\main.php(23): nv_date('d/m/Y', '2025-10-06')
+#2 D:\laragon\www\nukeviet\admin\index.php(182): require('D:\\laragon\\www\\...')
+#3 {main}
+  thrown] [FILE: /includes/functions.php] [LINE: 898]
